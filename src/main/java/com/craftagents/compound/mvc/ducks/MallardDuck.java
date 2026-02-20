@@ -1,0 +1,8 @@
+package com.craftagents.compound.mvc.ducks;
+
+public class MallardDuck implements Quackable {
+    @Override
+    public void quack() {
+        System.out.println("Quack");
+    }
+}
